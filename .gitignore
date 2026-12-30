@@ -1,0 +1,6 @@
+.runtime/
+*.log
+.env
+*secret*
+*key*.json
+node_modules/
